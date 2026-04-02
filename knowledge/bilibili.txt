@@ -1,0 +1,7 @@
+# 创建知识库文件
+cat > knowledge/bilibili.txt << 'EOF'
+王师傅和小毛毛是B站UP主，UID是452606628。
+该账号主要发布美食探店视频，粉丝数超过180万。
+B站用户搜索可以通过用户名或UID进行。
+获取用户视频列表需要调用API: https://api.bilibili.com/x/space/arc/search
+EOF

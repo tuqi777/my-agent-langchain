@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/root/my-agent-langchain/logs/.85406e22dd8636f4320d1933ceded60d6c2ed1ce-audit.json",
+    "files": [
+        {
+            "date": 1775094994432,
+            "name": "/root/my-agent-langchain/logs/error-2026-04-02.log",
+            "hash": "7c326b333f4713dfc7badbc819987c684e4e852b91d325c08fadb609d829f9fd"
+        }
+    ],
+    "hashType": "sha256"
+}
